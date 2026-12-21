@@ -1,0 +1,36 @@
+{
+  "name": "@krikbuzz/frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@krikbuzz/contracts": "0.1.0",
+    "@tanstack/react-query": "latest",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "lucide-react": "latest",
+    "next": "^16",
+    "radix-ui": "latest",
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwind-merge": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@testing-library/dom": "latest",
+    "@testing-library/react": "latest",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "jsdom": "^26",
+    "tailwindcss": "^4",
+    "vitest": "^4"
+  },
+  "type": "module"
+}

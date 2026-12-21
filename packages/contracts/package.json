@@ -1,0 +1,16 @@
+{
+  "name": "@krikbuzz/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "type": "module",
+  "exports": {
+    "./*": {
+      "types": "./src/*.ts"
+    }
+  }
+}
